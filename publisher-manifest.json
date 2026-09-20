@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e7b8b94a3319a4d4b60b7db7",
+  "owner": "qh6b3qjke",
+  "repo": "page-eca80e70f9d7c8475539d4b8",
+  "title": "ssLinks",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eca80e70f9d7c8475539d4b8",
+      "a": "ssLinks",
+      "b": "2027最新官网",
+      "entity": "ssLinks",
+      "brand": "ssLinks",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0fd837f884f54826742b0fb87f2f40b6c4cd408c27b3afc564560fa9e6fab871",
+      "content": {
+        "primary_entity": "ssLinks",
+        "keyword1": "ssLinks",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，Windows、macOS、Android、iOS 与路由器各有对应订阅方式。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "对比基础版、旗舰版与团队版后，按你的设备数量与流量需求选定套餐并完成订阅。",
+          "AI_CLOSING_TITLE": "选好套餐即可开始",
+          "AI_DESCRIPTION": "，ssLinks 面向需要稳定海外加速的用户提供三类套餐，基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并带 IPLC 专线游戏加速优化，团队版每月 1000GB 流量支持 20 台设备并支持企业定制路由。可在 Windows、macOS、Android、iOS 及路由器上按客户端文档配置订阅，年付方案分别为 ¥150、¥350、¥850。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与订阅周期三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐选择角度",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TEXT_2": "每月 100GB 到 1000GB 流量，覆盖轻度浏览到团队协作。",
+          "AI_FEATURE_TITLE_2": "流量额度",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，三档年付价格为 ¥150、¥350、¥850。",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量档位，再按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "ssLinks 提供基础版、旗舰版与团队版三档海外加速套餐，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，旗舰版还带 IPLC 专线游戏加速优化。",
+          "AI_HERO_SUBTITLE": "多设备海外加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付 ¥150 起更省费用",
+          "AI_HIGHLIGHT_3": "多平台客户端按文档配置",
+          "AI_PLANS_INTRO": "基础版适合单人或少量设备，旗舰版带 IPLC 专线与优先工单，团队版提供高带宽节点与企业定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与每月流量需求，在基础版、旗舰版、团队版之间选择。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与客户端类型，确认满足当前设备环境。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "依照对应平台客户端文档导入订阅，完成账号与节点配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "ssLinks 海外加速",
+          "AI_FAQ_ANSWER_1": "三档套餐按月计费：基础版 15 元、旗舰版 35 元、团队版 85 元。按年付分别为 150 元、350 元和 850 元，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。设备数量按同时在线计算，手机、电脑和平板都算在内。",
+          "AI_FAQ_ANSWER_3": "常见客户端如 Windows 上的 Clash Verge、macOS 上的 ClashX、Android 上的 v2rayNG、iOS 上的 Shadowrocket，均可手动导入订阅链接。",
+          "AI_FAQ_ANSWER_4": "每月流量用完后可等待下月重置，或升级到更高档位获取更多流量。团队版每月 1000GB，适合团队或重度使用场景。",
+          "AI_FAQ_ANSWER_5": "基础版与旗舰版节点池不同，旗舰版提供 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点与企业定制路由，可按需求选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "ssLinks 套餐价格是多少？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持几台设备？",
+          "AI_FAQ_QUESTION_3": "哪些客户端可以导入订阅？",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_QUESTION_5": "各套餐线路有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fjxax.cn",
+    "host": "fjxax.cn"
+  },
+  "file_hashes": {
+    "index.html": "f5a443b71bdc880ccebbc3d04c4ef45b561015c882f9ac72aad42d579019f77e",
+    "sitemap.xml": "471bf8954219ddb69f005fd764276cef7215e0d075836a93a2bde3256ed9dbc4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "15f0c05cedc4e2ea32da6a64186a13d02ec848576d1220cce20f7ce3a4b75f32",
+    "robots.txt": "eea716f3290ac002eb6acbc83fbfbb091466cd8bf296c0ef348883156afb285e",
+    "b5bae61ba6cc117f0aeba981839c5b8e.txt": "6a58864eb5e0dc831068d01593ed5199257f3dd117af4ed2158c0972f8bbe9af"
+  },
+  "revision": "4c0243dcd9a62e7e06c14f3b68b8c1f4e2b488b320b8039cb451498f60ae3351"
+}
